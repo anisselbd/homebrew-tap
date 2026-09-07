@@ -1,6 +1,6 @@
 cask "upkeepy" do
-  version "1.0.0"
-  sha256 "fcdc6f93900c8f7ce4af325a5b4144fb564b75c2285eb6186192dafe5c443b9c"
+  version "1.1.0"
+  sha256 "92c2da217ed39b955dae76045dc6df4ff3edaaab61e4e05b41cd26be394ca242"
 
   url "https://github.com/anisselbd/upkeepy/releases/download/v#{version}/UpKeepy-#{version}.dmg"
   name "UpKeepy"
